@@ -1,0 +1,40 @@
+{
+  "name": "zen-editor",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "watch": "vite build --watch"
+  },
+  "dependencies": {
+    "@tiptap/core": "3.6.2",
+    "@tiptap/extension-blockquote": "3.6.2",
+    "@tiptap/extension-bold": "3.6.2",
+    "@tiptap/extension-bubble-menu": "3.6.2",
+    "@tiptap/extension-code-block": "3.6.2",
+    "@tiptap/extension-document": "^3.13.0",
+    "@tiptap/extension-floating-menu": "3.6.2",
+    "@tiptap/extension-heading": "3.6.2",
+    "@tiptap/extension-history": "^3.13.0",
+    "@tiptap/extension-image": "3.6.2",
+    "@tiptap/extension-italic": "3.6.2",
+    "@tiptap/extension-link": "3.6.2",
+    "@tiptap/extension-paragraph": "^3.13.0",
+    "@tiptap/extension-placeholder": "^3.6.2",
+    "@tiptap/extension-text": "^3.13.0",
+    "@tiptap/extensions": "^3.6.2",
+    "@tiptap/pm": "^3.13.0",
+    "@types/prismjs": "^1.26.5",
+    "lit": "^3.3.1",
+    "prismjs": "^1.30.0",
+    "tippy.js": "^6.3.7"
+  },
+  "devDependencies": {
+    "@umbraco-cms/backoffice": "^17.0.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  }
+}

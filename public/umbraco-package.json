@@ -1,0 +1,20 @@
+{
+  "$schema": "../../umbraco-package-schema.json",
+  "name": "Zen Editor",
+  "version": "1.0.1",
+  "extensions": [
+    {
+      "type": "propertyEditorUi",
+      "alias": "Zen.PropertyEditorUi.ZenEditor",
+      "name": "Zen Editor Property Editor UI",
+      "element": "/App_Plugins/zen-editor/property-editor.js",
+      "elementName": "zen-property-editor",
+      "meta": {
+        "label": "Zen Editor",
+        "propertyEditorSchemaAlias": "Umbraco.TextArea",
+        "icon": "icon-edit",
+        "group": "richContent"
+      }
+    }
+  ]
+}
